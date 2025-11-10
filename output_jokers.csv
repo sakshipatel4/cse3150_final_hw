@@ -1,0 +1,5 @@
+Round,PlayerA_Count,PlayerB_Count,PlayerA_Cards,PlayerB_Cards
+1,5,3,"Red Joker, Queen of Spades, King of Diamonds, Jack of Hearts, A of Clubs","Black Joker, 5 of Hearts, 10 of Spades"
+2,6,2,"Queen of Spades, King of Diamonds, Jack of Hearts, A of Clubs, Red Joker, Black Joker","5 of Hearts, 10 of Spades"
+3,7,1,"King of Diamonds, Jack of Hearts, A of Clubs, Red Joker, Black Joker, Queen of Spades, 5 of Hearts","10 of Spades"
+4,8,0,"Jack of Hearts, A of Clubs, Red Joker, Black Joker, Queen of Spades, 5 of Hearts, King of Diamonds, 10 of Spades",""
